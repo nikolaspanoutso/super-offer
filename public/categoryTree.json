@@ -1,0 +1,244 @@
+{
+    "id": "Κατηγορίες",
+    "name": "Κατηγορίες",
+    "children": [
+        {
+            "id": "Καθαριότητα",
+            "name": "Καθαριότητα",
+            "children": [
+                {
+                    "id": "Είδη γενικού καθαρισμού",
+                    "name": "Είδη γενικού καθαρισμού",
+                    "children": [
+                        {
+                            "id": "Dr Beckmann Καθαρ Πλυν Ρούχ 250γρ",
+                            "name": "Dr Beckmann Καθαρ Πλυν Ρούχ 250γρ"
+                        },
+                        {
+                            "id": "Klinex Σπρέυ 4σε1 750ml",
+                            "name": "Klinex Σπρέυ 4σε1 750ml"
+                        },
+                        {
+                            "id": "Overlay Κρέμα Επίπλων 250ml",
+                            "name": "Overlay Κρέμα Επίπλων 250ml"
+                        },
+                        {
+                            "id": "Fornet Καθαρ Φούρνου 300ml",
+                            "name": "Fornet Καθαρ Φούρνου 300ml"
+                        },
+                        {
+                            "id": "Roli Καθαριστικό Σκόνη Για Όλες Τις Επιφάνειες Λεμονί 500γρ",
+                            "name": "Roli Καθαριστικό Σκόνη Για Όλες Τις Επιφάνειες Λεμονί 500γρ"
+                        }
+                    ]
+                },
+                {
+                    "id": "Απορρυπαντικά",
+                    "name": "Απορρυπαντικά",
+                    "children": [
+                        {
+                            "id": "Fairy Υγρό Πιάτων Ultra Λεμόνι 900ml",
+                            "name": "Fairy Υγρό Πιάτων Ultra Λεμόνι 900ml"
+                        },
+                        {
+                            "id": "Neomat Υγρό Απορρυπαντικό Ρούχων Τριαντάφυλλο 62μεζ",
+                            "name": "Neomat Υγρό Απορρυπαντικό Ρούχων Τριαντάφυλλο 62μεζ"
+                        },
+                        {
+                            "id": "Finish Υγρό Απορρυπαντικό Πλυντηρίου Πιάτων Lemon 1λιτ",
+                            "name": "Finish Υγρό Απορρυπαντικό Πλυντηρίου Πιάτων Lemon 1λιτ"
+                        },
+                        {
+                            "id": "Εύρηκα Υγρό Απορρυπαντικό Ρούχων Μασσαλίας 30μεζ",
+                            "name": "Εύρηκα Υγρό Απορρυπαντικό Ρούχων Μασσαλίας 30μεζ"
+                        },
+                        {
+                            "id": "Skip Υγρό Απορρυπαντικό Ρούχων Spring Fresh 42μεζ",
+                            "name": "Skip Υγρό Απορρυπαντικό Ρούχων Spring Fresh 42μεζ"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "Ποτά - Αναψυκτικά",
+            "name": "Ποτά - Αναψυκτικά",
+            "children": [
+                {
+                    "id": "Μπύρες",
+                    "name": "Μπύρες",
+                    "children": [
+                        {
+                            "id": "Heineken Μπύρα 6X330ml",
+                            "name": "Heineken Μπύρα 6X330ml"
+                        },
+                        {
+                            "id": "Heineken Μπύρα Premium Lager 500ml",
+                            "name": "Heineken Μπύρα Premium Lager 500ml"
+                        },
+                        {
+                            "id": "Heineken Μπύρα 330ml",
+                            "name": "Heineken Μπύρα 330ml"
+                        },
+                        {
+                            "id": "Stella Artois Μπύρα 330ml",
+                            "name": "Stella Artois Μπύρα 330ml"
+                        },
+                        {
+                            "id": "Amstel Μπύρα Premium Quality 0,5λιτ",
+                            "name": "Amstel Μπύρα Premium Quality 0,5λιτ"
+                        }
+                    ]
+                },
+                {
+                    "id": "Κρασιά",
+                    "name": "Κρασιά",
+                    "children": [
+                        {
+                            "id": "Μπύρες",
+                            "name": "Μπύρες",
+                            "children": [
+                                {
+                                    "id": "Moscato D'Αsti Casarito Κρασί 750ml",
+                                    "name": "Moscato D'Αsti Casarito Κρασί 750ml"
+                                },
+                                {
+                                    "id": "Calliga Demi Sec Ροζέ Οίνος 750ml",
+                                    "name": "Calliga Demi Sec Ροζέ Οίνος 750ml"
+                                },
+                                {
+                                    "id": "Κρασί Της Παρέας Ροζέ Κοκκινέλι 1λιτ",
+                                    "name": "Κρασί Της Παρέας Ροζέ Κοκκινέλι 1λιτ"
+                                },
+                                {
+                                    "id": "Asti Martini Αφρώδης Οίνος 0,75λιτ",
+                                    "name": "Asti Martini Αφρώδης Οίνος 0,75λιτ"
+                                },
+                                {
+                                    "id": "Ρούσσος Νάμα Κρασί Ερυθρό Γλυκο 375ml",
+                                    "name": "Ρούσσος Νάμα Κρασί Ερυθρό Γλυκο 375ml"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "Προσωπική φροντίδα",
+                    "name": "Προσωπική φροντίδα",
+                    "children": [
+                        {
+                            "id": "Αποσμητικά",
+                            "name": "Αποσμητικά",
+                            "children": [
+                                {
+                                    "id": "Axe Αποσμητικό Σπρέυ Africa 150ml",
+                                    "name": "Axe Αποσμητικό Σπρέυ Africa 150ml"
+                                },
+                                {
+                                    "id": "Nivea Black/White Invisible 48h Rollon 50ml",
+                                    "name": "Nivea Black/White Invisible 48h Rollon 50ml"
+                                },
+                                {
+                                    "id": "Noxzema Αποσμ Rollon Classic 50ml",
+                                    "name": "Noxzema Αποσμ Rollon Classic 50ml"
+                                },
+                                {
+                                    "id": "Dove Deodorant Κρέμα Rollon 50ml",
+                                    "name": "Dove Deodorant Κρέμα Rollon 50ml"
+                                },
+                                {
+                                    "id": "Axe Αποσμ Σπρέυ Dark Temptation 150ml",
+                                    "name": "Axe Αποσμ Σπρέυ Dark Temptation 150ml"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "Ξυριστικά - Αποτριχωτικά",
+                            "name": "Ξυριστικά - Αποτριχωτικά",
+                            "children": [
+                                {
+                                    "id": "Gillette Fusion 5 Proglide Ξυρ Μηχ+Ανταλ",
+                                    "name": "Gillette Fusion 5 Proglide Ξυρ Μηχ+Ανταλ"
+                                },
+                                {
+                                    "id": "Bic Ξυρ Μηχ Classic 10τεμ",
+                                    "name": "Bic Ξυρ Μηχ Classic 10τεμ"
+                                },
+                                {
+                                    "id": "Gilette Ξυρ Μ/Χ Blue II Slalom 5τεμ",
+                                    "name": "Gilette Ξυρ Μ/Χ Blue II Slalom 5τεμ"
+                                },
+                                {
+                                    "id": "Gillette Venus Close&Clean+2 Ανταλ",
+                                    "name": "Gillette Venus Close&Clean+2 Ανταλ"
+                                },
+                                {
+                                    "id": "Gillette Sensor Excel Ανταλ Ξυρ 5 τεμ",
+                                    "name": "Gillette Sensor Excel Ανταλ Ξυρ 5 τεμ"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "Τρόφιμα",
+            "name": "Τρόφιμα",
+            "children": [
+                {
+                    "id": "Αυγά",
+                    "name": "Αυγά",
+                    "children": [
+                        {
+                            "id": "Ω3 Αυγά Αμερικ Γεωργ Σχολής 6τ Large 63-73γρ",
+                            "name": "Ω3 Αυγά Αμερικ Γεωργ Σχολής 6τ Large 63-73γρ"
+                        },
+                        {
+                            "id": "Χρυσά Αυγά Εξαίρετα Φρέσκα Large 6τ Χ 63γρ Πλαστ Θήκη",
+                            "name": "Χρυσά Αυγά Εξαίρετα Φρέσκα Large 6τ Χ 63γρ Πλαστ Θήκη"
+                        },
+                        {
+                            "id": "Χρυσά Αυγά Φρέσκα Αχυρώνα Medium 53-63γρ 6τεμ",
+                            "name": "Χρυσά Αυγά Φρέσκα Αχυρώνα Medium 53-63γρ 6τεμ"
+                        },
+                        {
+                            "id": "Χρυσά Αυγά Ελληνικά Βιολ 6τ Medium 348γρ",
+                            "name": "Χρυσά Αυγά Ελληνικά Βιολ 6τ Medium 348γρ"
+                        },
+                        {
+                            "id": "Χρυσά Αυγά Φρέσκα Medium 53/63 γρ.τεμ",
+                            "name": "Χρυσά Αυγά Φρέσκα Medium 53/63 γρ.τεμ"
+                        }
+                    ]
+                },
+                {
+                    "id": "Γιαούρτια",
+                    "name": "Γιαούρτια",
+                    "children": [
+                        {
+                            "id": "Φάγε Γιαούρτι Αγελαδίτσα 4% 3χ200γρ",
+                            "name": "Φάγε Γιαούρτι Αγελαδίτσα 4% 3χ200γρ"
+                        },
+                        {
+                            "id": "Φάγε Total Γιαούρτι 5% Φάγε 3Χ200γρ",
+                            "name": "Φάγε Total Γιαούρτι 5% Φάγε 3Χ200γρ"
+                        },
+                        {
+                            "id": "Όλυμπος Γιαούρτι Στραγγιστό 10% 1κιλ",
+                            "name": "Όλυμπος Γιαούρτι Στραγγιστό 10% 1κιλ"
+                        },
+                        {
+                            "id": "Ροδόπη Γιαούρτι Πρόβειο 240γρ",
+                            "name": "Ροδόπη Γιαούρτι Πρόβειο 240γρ"
+                        },
+                        {
+                            "id": "Δέλτα Advance Επιδ Μπαν/Μηλο 2Χ150γρ",
+                            "name": "Δέλτα Advance Επιδ Μπαν/Μηλο 2Χ150γρ"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,515 @@
+[
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e44e"
+    },
+    "lat": 38.2080319,
+    "long": 21.712654,
+    "name": "Lidl",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e44f"
+    },
+    "lat": 38.28931,
+    "long": 21.7806567,
+    "name": "The Mart",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e450"
+    },
+    "lat": 38.2633511,
+    "long": 21.7434265,
+    "name": "Lidl",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e451"
+    },
+    "lat": 38.2952086,
+    "long": 21.7908028,
+    "name": "Σουπερμάρκετ Ανδρικόπουλος",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e452"
+    },
+    "lat": 38.2104365,
+    "long": 21.7642075,
+    "name": "Σκλαβενίτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e453"
+    },
+    "lat": 38.23553,
+    "long": 21.7622778,
+    "name": "Papakos",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e454"
+    },
+    "lat": 38.2312926,
+    "long": 21.740082,
+    "name": "Lidl",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e455"
+    },
+    "lat": 38.3013087,
+    "long": 21.7814957,
+    "name": "Σκλαβενίτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e456"
+    },
+    "lat": 38.2596476,
+    "long": 21.7489662,
+    "name": "Σκλαβενίτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e457"
+    },
+    "lat": 38.2613806,
+    "long": 21.7436127,
+    "name": "Ρουμελιώτης SUPER Market",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e458"
+    },
+    "lat": 38.2585236,
+    "long": 21.741582,
+    "name": "Σκλαβενίτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e459"
+    },
+    "lat": 38.2323892,
+    "long": 21.7473265,
+    "name": "My market",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e45a"
+    },
+    "lat": 38.2322376,
+    "long": 21.7257294,
+    "name": "ΑΒ Βασιλόπουλος",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e45b"
+    },
+    "lat": 38.2644973,
+    "long": 21.7603629,
+    "name": "Markoulas",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e45c"
+    },
+    "lat": 38.3067563,
+    "long": 21.8051332,
+    "name": "Lidl",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e45d"
+    },
+    "lat": 38.2399863,
+    "long": 21.736371,
+    "name": "Ανδρικόπουλος",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e45e"
+    },
+    "lat": 38.2364945,
+    "long": 21.7373409,
+    "name": "Σκλαβενίτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e45f"
+    },
+    "lat": 38.2427052,
+    "long": 21.7342362,
+    "name": "My Market",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e460"
+    },
+    "lat": 38.2568618,
+    "long": 21.7396708,
+    "name": "My market",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e461"
+    },
+    "lat": 38.1951968,
+    "long": 21.7323293,
+    "name": "Ανδρικόπουλος",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e462"
+    },
+    "lat": 38.2565589,
+    "long": 21.7418506,
+    "name": "ΑΒ ΒΑΣΙΛΟΠΟΥΛΟΣ",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e463"
+    },
+    "lat": 38.2434859,
+    "long": 21.733285,
+    "name": "Σκλαβενίτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e464"
+    },
+    "lat": 38.2427963,
+    "long": 21.7302559,
+    "name": "Ανδρικόπουλος",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e465"
+    },
+    "lat": 38.2725804,
+    "long": 21.8364993,
+    "name": "Mini Market",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e466"
+    },
+    "lat": 38.2795377,
+    "long": 21.7667136,
+    "name": "Carna",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e467"
+    },
+    "lat": 38.3052409,
+    "long": 21.7770011,
+    "name": "Mini Market",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e468"
+    },
+    "lat": 38.2425794,
+    "long": 21.7296435,
+    "name": "Kronos",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e469"
+    },
+    "lat": 38.2585639,
+    "long": 21.7504681,
+    "name": "Φίλιππας",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e46a"
+    },
+    "lat": 38.2498065,
+    "long": 21.7363349,
+    "name": "No supermarket",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e46b"
+    },
+    "lat": 38.2490852,
+    "long": 21.735128,
+    "name": "Kiosk",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e46c"
+    },
+    "lat": 38.2493169,
+    "long": 21.7349115,
+    "name": "Kiosk",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e46d"
+    },
+    "lat": 38.2489563,
+    "long": 21.7344427,
+    "name": "Kiosk",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e46e"
+    },
+    "lat": 38.2569875,
+    "long": 21.7413066,
+    "name": "Kiosk",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e46f"
+    },
+    "lat": 38.2561434,
+    "long": 21.7409531,
+    "name": "Kiosk",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e470"
+    },
+    "lat": 38.2691937,
+    "long": 21.7481501,
+    "name": "Ανδρικόπουλος - Supermarket",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e471"
+    },
+    "lat": 38.2690963,
+    "long": 21.7497014,
+    "name": "Σκλαβενίτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e472"
+    },
+    "lat": 38.3277388,
+    "long": 21.8764222,
+    "name": "Mini Market",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e473"
+    },
+    "lat": 38.2170935,
+    "long": 21.7357783,
+    "name": "ΑΒ Βασιλόπουλος",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e474"
+    },
+    "lat": 38.2160259,
+    "long": 21.7321204,
+    "name": "Mini Market",
+    "shop": "convenience"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e475"
+    },
+    "lat": 38.2504514,
+    "long": 21.7396687,
+    "name": "3A",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e476"
+    },
+    "lat": 38.2486316,
+    "long": 21.7389771,
+    "name": "Spar",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e477"
+    },
+    "lat": 38.2481545,
+    "long": 21.7383224,
+    "name": "ΑΝΔΡΙΚΟΠΟΥΛΟΣ",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e478"
+    },
+    "lat": 38.2429466,
+    "long": 21.7308044,
+    "name": "ΑΝΔΡΙΚΟΠΟΥΛΟΣ",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e479"
+    },
+    "lat": 38.2392836,
+    "long": 21.7265283,
+    "name": "MyMarket",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e47a"
+    },
+    "lat": 38.2346622,
+    "long": 21.7253472,
+    "name": "Ena Cash And Carry",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e47b"
+    },
+    "lat": 38.2358002,
+    "long": 21.7294915,
+    "name": "ΚΡΟΝΟΣ - (Σκαγιοπουλείου)",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e47c"
+    },
+    "lat": 38.2379176,
+    "long": 21.7306406,
+    "name": "Ανδρικόπουλος Super Market",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e47d"
+    },
+    "lat": 38.2375068,
+    "long": 21.7328984,
+    "name": "3Α Αράπης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e47e"
+    },
+    "lat": 38.2361127,
+    "long": 21.733787,
+    "name": "Γαλαξίας",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e47f"
+    },
+    "lat": 38.2360129,
+    "long": 21.7283123,
+    "name": "Super Market Θεοδωρόπουλος",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e480"
+    },
+    "lat": 38.2390442,
+    "long": 21.7340723,
+    "name": "Super Market ΚΡΟΝΟΣ",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e481"
+    },
+    "lat": 38.2601801,
+    "long": 21.7428703,
+    "name": "Σκλαβενίτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e482"
+    },
+    "lat": 38.2586424,
+    "long": 21.7460078,
+    "name": "3A ARAPIS",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e483"
+    },
+    "lat": 38.2454669,
+    "long": 21.7355058,
+    "name": "Μασούτης",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e484"
+    },
+    "lat": 38.24957,
+    "long": 21.7380288,
+    "name": "ΑΒ Shop & Go",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e485"
+    },
+    "lat": 38.2398789,
+    "long": 21.7455558,
+    "name": "3Α ΑΡΑΠΗΣ",
+    "shop": "supermarket"
+  },
+  {
+    "_id": {
+      "$oid": "63c2d51de4e938f21564e486"
+    },
+    "lat": 38.2554443,
+    "long": 21.7408745,
+    "name": "Περίπτερο",
+    "shop": "convenience"
+  }
+]

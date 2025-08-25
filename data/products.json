@@ -1,0 +1,402 @@
+[
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e48a"
+    },
+    "name": "Dr Beckmann Καθαρ Πλυν Ρούχ 250γρ",
+    "category": "Καθαριότητα",
+    "subcategory": "Είδη γενικού καθαρισμού",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9A%CE%B1%CE%B8_%CE%A3%CE%BA_%CE%A0%CE%BB%CF%85%CE%BD_%CE%A1%CE%BF%CF%85%CF%87%CF%89%CE%BD_Dr_Beckmann_250%CE%93.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e48b"
+    },
+    "name": "Klinex Σπρέυ 4σε1 750ml",
+    "category": "Καθαριότητα",
+    "subcategory": "Είδη γενικού καθαρισμού",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/Klinex_%CE%A3%CF%80%CF%81%CE%AD%CF%85_4%CF%83%CE%B51.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e48c"
+    },
+    "name": "Overlay Κρέμα Επίπλων 250ml",
+    "category": "Καθαριότητα",
+    "subcategory": "Είδη γενικού καθαρισμού",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9A%CF%81%CE%B5%CE%BC%CE%B1_%CE%95%CF%80%CE%B9%CF%80%CE%BB%CF%89%CE%BD_Overlay_250ML.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e48d"
+    },
+    "name": "Fornet Καθαρ Φούρνου 300ml",
+    "category": "Καθαριότητα",
+    "subcategory": "Είδη γενικού καθαρισμού",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9A%CE%B1%CE%B8%CE%B1%CF%81_%CE%A6%CE%BF%CF%8D%CF%81%CE%BD%CE%BF%CF%85_Fornet.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e48e"
+    },
+    "name": "Roli Καθαριστικό Σκόνη Για Όλες Τις Επιφάνειες Λεμονί 500γρ",
+    "category": "Καθαριότητα",
+    "subcategory": "Είδη γενικού καθαρισμού",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/Roli_%CE%9A%CE%B1%CE%B8%CE%B1%CF%81%CE%B9%CF%83%CF%84%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BA%CF%8C%CE%BD%CE%B7_%CE%93%CE%B9%CE%B1_%CE%8C%CE%BB%CE%B5%CF%82_%CE%A4%CE%B9%CF%82_%CE%95%CF%80%CE%B9%CF%86%CE%AC%CE%BD%CE%B5%CE%B9%CE%B5%CF%82_%CE%9B%CE%B5%CE%BC%CE%BF%CE%BD%CE%AF_500%CE%B3%CF%81.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e48f"
+    },
+    "name": "Fairy Υγρό Πιάτων Ultra Λεμόνι 900ml",
+    "category": "Καθαριότητα",
+    "subcategory": "Απορρυπαντικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/Fairy_Ultra_%CE%9B%CE%B5%CE%BC%CF%8C%CE%BD%CE%B9.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e490"
+    },
+    "name": "Neomat Υγρό Απορρυπαντικό Ρούχων Τριαντάφυλλο 62μεζ",
+    "category": "Καθαριότητα",
+    "subcategory": "Απορρυπαντικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/Neomat_%CE%A5%CE%B3%CF%81%CF%8C_%CE%91%CF%80%CE%BF%CF%81%CF%81%CF%85%CF%80%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%A1%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%A4%CF%81%CE%B9%CE%B1%CE%BD%CF%84%CE%AC%CF%86%CF%85%CE%BB%CE%BB%CE%BF_62%CE%BC%CE%B5%CE%B6.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e491"
+    },
+    "name": "Omo Σκόνη 425γρ",
+    "category": "Καθαριότητα",
+    "subcategory": "Απορρυπαντικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9F%CE%BC%CE%BF_%CE%A3%CE%BA%CE%BF%CE%BD%CE%B7_425%CE%93%CE%A1.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e492"
+    },
+    "name": "Εύρηκα Υγρό Απορρυπαντικό Ρούχων Μασσαλίας 30μεζ",
+    "category": "Καθαριότητα",
+    "subcategory": "Απορρυπαντικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%95%CF%8D%CF%81%CE%B7%CE%BA%CE%B1_%CE%A5%CE%B3%CF%81%CF%8C_%CE%91%CF%80%CE%BF%CF%81%CF%81%CF%85%CF%80%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%A1%CE%BF%CF%8D%CF%89%CE%BD_%CE%9C%CE%B1%CF%83%CF%83%CE%B1%CE%BB%CE%AF%CE%B1%CF%82_30%CE%BC%CE%B5%CE%B6.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e493"
+    },
+    "name": "Skip Υγρό Απορρυπαντικό Ρούχων Spring Fresh 42μεζ",
+    "category": "Καθαριότητα",
+    "subcategory": "Απορρυπαντικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/Skip_%CE%A5%CE%B3%CF%81%CF%8C_%CE%91%CF%80%CE%BF%CF%81%CF%81%CF%85%CF%80%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%A1%CE%BF%CF%8D%CF%89%CE%BD_Spring_Fresh.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e494"
+    },
+    "name": "Heineken Μπύρα 6X330ml",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Μπύρες",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9C%CF%80%CF%8D%CF%81%CE%B1_Heineken_%CE%9A%CE%BF%CF%85%CF%84%CE%AF_6%CF%80%CE%BB%CE%BF.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e495"
+    },
+    "name": "Heineken Μπύρα Premium Lager 500ml",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Μπύρες",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9C%CF%80%CE%B9%CF%81%CE%B1_Heineken_Cpl_K2_500M_%CE%A6%CE%B9%CE%B1%CE%BB_E%CF%80%CE%B9.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e496"
+    },
+    "name": "Heineken Μπύρα 330ml",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Μπύρες",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9C%CF%80%CE%B9%CF%81%CE%B1_Heineken_Cpl_K2_330M_%CE%A6%CE%B9%CE%B1%CE%BB_%CE%95%CF%80%CE%B9.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e497"
+    },
+    "name": "Stella Artois Μπύρα 330ml",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Μπύρες",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9C%CF%80%CF%85%CF%81%CE%B1_Stella_Artois_330ML_%CE%A6%CE%B9%CE%B1%CE%BB%CE%B7.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e498"
+    },
+    "name": "Amstel Μπύρα Premium Quality 0,5λιτ",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Μπύρες",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9C%CF%80%CE%B9%CF%81%CE%B1_Amstel_500ML_%CE%93%CF%85%CE%B1_%CE%9C%CF%80%CE%BF%CF%85.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e499"
+    },
+    "name": "Moscato D'Αsti Casarito Κρασί 750ml",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Κρασιά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9A%CF%81%CE%B1%CF%83%CE%B9_Moscato_Dasti_Casarito_750ML.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e49a"
+    },
+    "name": "Calliga Demi Sec Ροζέ Οίνος 750ml",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Κρασιά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9F%CE%B9%CE%BD%CE%BF%CF%82_%CE%A1%CE%BF%CE%B6%CE%B5_%CE%97%CE%BC%CE%B9%CE%BE%CE%B7%CF%81%CE%BF%CF%82_Calliga_750%CE%9C.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e49b"
+    },
+    "name": "Κρασί Της Παρέας Ροζέ Κοκκινέλι 1λιτ",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Κρασιά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9A%CF%81%CE%B1%CF%83%CE%B9_%CE%A4%CE%B7%CF%82_%CE%A0%CE%B1%CF%81%CE%B5%CE%B1%CF%82_%CE%9A%CE%BF%CE%BA%CE%BA%CE%B9%CE%BD%CE%AD%CE%BB%CE%B9_1%CE%BB%CE%B9%CF%84.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e49c"
+    },
+    "name": "Asti Martini Αφρώδης Οίνος 0,75λιτ",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Κρασιά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CF%86%CF%81%CF%8E%CE%B4%CE%B7%CF%82_%CE%9F%CE%AF%CE%BD%CE%BF%CF%82_Asti_Martini_0%2C75l.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e49d"
+    },
+    "name": "Ρούσσος Νάμα Κρασί Ερυθρό Γλυκο 375ml",
+    "category": "Ποτά - Αναψυκτικά",
+    "subcategory": "Κρασιά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9A%CF%81%CE%B1%CF%83%CE%AF_%CE%9D%CE%AC%CE%BC%CE%B1_%CE%95%CF%81%CF%85%CE%B8%CF%81%CF%8C_%CE%93%CE%BB%CF%85%CE%BA%CE%BF_375ml_%CE%A1%CE%BF%CF%8D%CF%83%CF%83%CE%BF%CF%82.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e49e"
+    },
+    "name": "Axe Αποσμητικό Σπρέυ Africa 150ml",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Αποσμητικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CF%80%CE%BF%CF%83%CE%BC%CE%B7%CF%84%CE%B9%CE%BA%CF%8C_Axe_%CE%A3%CF%80%CF%81%CE%AD%CF%85_Africa_150ml.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e49f"
+    },
+    "name": "Nivea Black/White Invisible 48h Rollon 50ml",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Αποσμητικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/NIVEA_INV_BkaiWH_PWR_MEN_RON50M82245.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a0"
+    },
+    "name": "Noxzema Αποσμ Rollon Classic 50ml",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Αποσμητικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CF%80%CE%BF%CF%83%CE%BC_Noxzema_Rollon_Classic_50ml.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a1"
+    },
+    "name": "Dove Deodorant Κρέμα Rollon 50ml",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Αποσμητικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/DEO_%CE%9A%CE%A1%CE%95%CE%9C%CE%91_DOVE_50%CE%9C.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a2"
+    },
+    "name": "Axe Αποσμ Σπρέυ Dark Temptation 150ml",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Αποσμητικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CF%80%CE%BF%CF%83%CE%BC_Axe_%CE%A3%CF%80%CF%81%CE%AD%CF%85_Dark_Temptation_150ml.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a3"
+    },
+    "name": "Gillette Fusion 5 Proglide Ξυρ Μηχ+Ανταλ",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Ξυριστικά - Αποτριχωτικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/GILLETTE_%CE%9E%CE%A5%CE%A1%CE%9C%CE%97%CE%A7_FLEX1%CE%91%CE%9D%CE%A4%CE%9A%CE%9F.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a4"
+    },
+    "name": "Bic Ξυρ Μηχ Classic 10τεμ",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Ξυριστικά - Αποτριχωτικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9E%CF%85%CF%81_%CE%9C%CE%B7%CF%87_Bic_Classic_10%CF%84.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a5"
+    },
+    "name": "Gilette Ξυρ Μ/Χ Blue II Slalom 5τεμ",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Ξυριστικά - Αποτριχωτικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9E%CE%A5%CE%A1%CE%9C%CE%A7_GILETTE_BLUE_II_%CE%9A%CE%99%CE%9D5%CE%A4%CE%95%CE%9C.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a6"
+    },
+    "name": "Gillette Venus Close&Clean+2 Ανταλ",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Ξυριστικά - Αποτριχωτικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%9E%CE%A5%CE%A1%CE%99%CE%A3%CE%A4_%CE%9C%CE%97%CE%A7_VENUS_%CE%9C%CE%95_2_%CE%91%CE%9D%CE%A4%CE%91%CE%9B%CE%9B%CE%91%CE%9A%CE%A4%CE%99%CE%9A%CE%91.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a7"
+    },
+    "name": "Gillette Sensor Excel Ανταλ Ξυρ 5 τεμ",
+    "category": "Προσωπική φροντίδα",
+    "subcategory": "Ξυριστικά - Αποτριχωτικά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/BLI_%CE%91%CE%9D%CE%A4%CE%91%CE%9B%CE%9B%CE%91%CE%9A_%CE%9E%CE%A5%CE%A1_%CE%9C%CE%97%CE%A7%CE%91%CE%9D_EXCEL_SENSOR.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a8"
+    },
+    "name": "Ω3 Αυγά Αμερικ Γεωργ Σχολής 6τ Large 63-73γρ",
+    "category": "Τρόφιμα",
+    "subcategory": "Αυγά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CF%85%CE%B3%CE%AC_%CE%A93_%CE%91%CE%BC%CE%B5%CF%81%CE%B9%CE%BA_%CE%93%CE%B5%CF%89%CF%81%CE%B3_%CE%A3%CF%87%CE%BF%CE%BB%CE%AE%CF%82_6%CF%84_L_63_73%CE%B3%CF%81.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4a9"
+    },
+    "name": "Χρυσά Αυγά Εξαίρετα Φρέσκα Large 6τ Χ 63γρ Πλαστ Θήκη",
+    "category": "Τρόφιμα",
+    "subcategory": "Αυγά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CF%85%CE%B3%CE%AC_%CE%A7%CF%81%CF%85%CF%83%CE%AC_%CE%95%CE%BE%CE%B1%CE%AF%CF%81%CE%B5%CF%84%CE%B1_%CE%A6%CF%81%CE%AD%CF%83%CE%BA%CE%B1_Large_6%CF%84_%CE%A7_63%CE%B3%CF%81_%CE%A0%CE%BB%CE%B1%CF%83%CF%84_%CE%98%CE%AE%CE%BA%CE%B7.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4aa"
+    },
+    "name": "Χρυσά Αυγά Φρέσκα Αχυρώνα Medium 53-63γρ 6τεμ",
+    "category": "Τρόφιμα",
+    "subcategory": "Αυγά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CF%85%CE%B3%CE%AC_%CE%A7%CF%81%CF%85%CF%83%CE%B1_%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC_%CE%92%CE%B9%CE%BF%CE%BB_6t_Medium_348%CE%B3%CF%81.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4ab"
+    },
+    "name": "Χρυσά Αυγά Ελληνικά Βιολ 6τ Medium 348γρ",
+    "category": "Τρόφιμα",
+    "subcategory": "Αυγά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CF%85%CE%B3%CE%AC_%CE%A7%CF%81%CF%85%CF%83%CE%B1_%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC_%CE%92%CE%B9%CE%BF%CE%BB_6t_Medium_348%CE%B3%CF%81.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4ac"
+    },
+    "name": "Χρυσά Αυγά Φρέσκα Medium 53/63 γρ.τεμ",
+    "category": "Τρόφιμα",
+    "subcategory": "Αυγά",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%91%CE%A5%CE%93%CE%91_%CE%95%CE%9E%CE%91%CE%99%CE%A1%CE%95%CE%A4%CE%99%CE%9A%CE%91_%CE%A6%CE%A1%CE%95%CE%A3%CE%9A%CE%91_MEDIUM_5363_GR_6_%CE%A4%CE%95%CE%9C_%CE%A7%CE%A1%CE%A5%CE%A3%CE%91_%CE%91%CE%A5%CE%93%CE%91.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4ad"
+    },
+    "name": "Φάγε Γιαούρτι Αγελαδίτσα 4% 3χ200γρ",
+    "category": "Τρόφιμα",
+    "subcategory": "Γιαούρτια",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%93%CE%B9%CE%B1%CE%BF%CF%8D%CF%81%CF%84%CE%B9_%CE%91%CE%B3%CE%B5%CE%BB%CE%B1%CE%B4%CE%AF%CF%84%CF%83%CE%B1_4%25_3%CF%87200%CE%B3%CF%81.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4ae"
+    },
+    "name": "Φάγε Total Γιαούρτι 5% Φάγε 3Χ200γρ",
+    "category": "Τρόφιμα",
+    "subcategory": "Γιαούρτια",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%93%CE%B9%CE%B1%CE%BF%CF%8D%CF%81%CF%84%CE%B9_Total_5%25_3%CF%87200%CE%B3%CF%81_%CE%A6%CE%AC%CE%B3%CE%B5.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4af"
+    },
+    "name": "Όλυμπος Γιαούρτι Στραγγιστό 10% 1κιλ",
+    "category": "Τρόφιμα",
+    "subcategory": "Γιαούρτια",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%8C%CE%BB%CF%85%CE%BC%CF%80%CE%BF%CF%82_%CE%93%CE%B9%CE%B1%CE%BF%CF%8D%CF%81%CF%84%CE%B9_%CE%A3%CF%84%CF%81%CE%B1%CE%B3%CE%B3%CE%B9%CF%83%CF%84%CF%8C_10_1%CE%BA%CE%B9%CE%BB.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4b0"
+    },
+    "name": "Ροδόπη Γιαούρτι Πρόβειο 240γρ",
+    "category": "Τρόφιμα",
+    "subcategory": "Γιαούρτια",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%93%CE%99%CE%91%CE%9F%CE%A5%CE%A1%CE%A4%CE%99_%CE%A0%CE%A1%CE%9F%CE%92%CE%95%CE%99%CE%9F_%CE%A1%CE%9F%CE%94%CE%9F%CE%A0%CE%97_240%CE%93%CE%A1.jpg",
+    "prices": null
+  },
+  {
+    "_id": {
+      "$oid": "63c2d55ae4e938f21564e4b1"
+    },
+    "name": "Δέλτα Advance Επιδ Μπαν/Μηλο 2Χ150γρ",
+    "category": "Τρόφιμα",
+    "subcategory": "Γιαούρτια",
+    "image_url": "https://warply.s3.amazonaws.com/applications/ed840ad545884deeb6c6b699176797ed/products/%CE%95%CF%80%CE%B9%CE%B4_Advance_%CE%9C%CF%80%CE%B1%CE%BD-%CE%9C%CE%B7%CE%BB%CE%BF_2%CF%87150%CE%B3%CF%81.jpg",
+    "prices": null
+  }
+]

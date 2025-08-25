@@ -1,0 +1,1961 @@
+[{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba35"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e48a"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 100.04
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.01
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.02
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 0.99
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba36"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e48b"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba37"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e48c"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba38"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e48d"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba39"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e48e"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba3a"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e48f"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba3b"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e490"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba3c"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e491"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba3d"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e492"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba3e"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e493"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba3f"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e494"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba40"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e495"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba41"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e496"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba42"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e497"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba43"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e498"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba44"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e499"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba45"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e49a"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba46"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e49b"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba47"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e49c"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba48"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e49d"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba49"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e49e"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba4a"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e49f"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba4b"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a0"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba4c"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a1"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba4d"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a2"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba4e"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a3"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba4f"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a4"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba50"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a5"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba51"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a6"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba52"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a7"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba53"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a8"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba54"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4a9"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba55"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4aa"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba56"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4ab"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba57"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4ac"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba58"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4ad"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba59"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4ae"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba5a"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4af"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba5b"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4b0"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.03
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.95
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 1.93
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 1.94
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 1.85
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6490381a38ad1181300cba5c"
+  },
+  "product_id": {
+    "$oid": "63c2d55ae4e938f21564e4b1"
+  },
+  "prices": [
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686787200000"
+        }
+      },
+      "price": 2.08
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686873600000"
+        }
+      },
+      "price": 1.91
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1686960000000"
+        }
+      },
+      "price": 2.12
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687046400000"
+        }
+      },
+      "price": 2.11
+    },
+    {
+      "date": {
+        "$date": {
+          "$numberLong": "1687132800000"
+        }
+      },
+      "price": 2.11
+    }
+  ]
+}]
